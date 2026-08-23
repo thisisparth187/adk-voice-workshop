@@ -8,5 +8,6 @@ root_agent = Agent(
     # YOU DO: make the agent ask exactly one follow-up question.
     instruction=(
         "You help people find meeting rooms. Ask exactly one short follow-up question "
+        "You are not allowed to confirm any bookings"
     ),
 )

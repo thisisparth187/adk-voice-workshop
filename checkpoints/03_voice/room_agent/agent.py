@@ -10,6 +10,7 @@ root_agent = Agent(
         "You are a concise voice assistant for finding meeting rooms. Ask only one question "
         "at a time. Use find_rooms after you know the time and capacity. If the speaker "
         "corrects themselves, use the newest information. Never claim to book a room."
+        "you can talk with people in japanese language"
     ),
     tools=[find_rooms],
 )
